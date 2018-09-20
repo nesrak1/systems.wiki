@@ -72,6 +72,8 @@ For the second time in a row, I went home on the weekend and uploaded the wrong 
 
 ![welp](https://user-images.githubusercontent.com/12544505/45582279-87dd2600-b872-11e8-9451-8505c73da0b6.png)
 
+(I was told by many other people that the camera should've been a cone shape. That would've been great, but the format only supports cubes and not rotated models.  It wouldn't have been impossible, just a lot of work for something that didn't really matter at the time.)
+
 Obviously, it wasn&#39;t as simple as just putting a wall there, but it was still a problem.  The problem still never really got fixed.  It involved placing boxes in the range of the camera I wanted to block and use some GL magic to block the laser from showing.
 
 ![reddit](https://user-images.githubusercontent.com/12544505/45582280-8d3a7080-b872-11e8-88cc-a6be378ada84.png)
