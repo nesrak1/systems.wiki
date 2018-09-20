@@ -86,7 +86,7 @@ The last day I did pretty much everything.  I set up some bad tutorials, redid t
 
 ![space octopus](https://user-images.githubusercontent.com/12544505/45582283-94fa1500-b872-11e8-8c6d-d8b2cae5a9d3.png)
 
-He was supposed to be much harder but I had no time to playtest with lights out soon.  I cobbled everything together, compiled it (unsurprisingly at 12kb, could&#39;ve been smaller), and uploaded it without testing it at all past the main menu.  If I had taken a little bit more time to test it I would&#39;ve noticed that everything was way too dark.  To see what size my game was currently at, I would copy over the precompressed shaders into the small js file.  My folder was getting a bit disorganized as the competition went on:
+He was supposed to be much harder but I had no time to playtest with it being almost midnight.  I cobbled everything together, compiled it (unsurprisingly at 12kb, could&#39;ve been smaller), and uploaded it without testing it at all past the main menu.  If I had taken a little bit more time to test it I would&#39;ve noticed that everything was way too dark.  To see what size my game was currently at, I would copy over the precompressed shaders into the small js file.  My folder was getting a bit disorganized as the competition went on:
 
 ![folder](https://user-images.githubusercontent.com/12544505/45582284-9a575f80-b872-11e8-958c-330ac669b7ae.png)
 
